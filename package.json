@@ -1,0 +1,18 @@
+﻿{
+  "name": "analizador-bet",
+  "version": "0.1.0",
+  "description": "Detector de arbitragem em apostas (1X2) com JavaScript/Node.js",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:once": "node src/index.js --once --source=json --file=src/data/sample-odds.json",
+    "lint": "node -c src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
+

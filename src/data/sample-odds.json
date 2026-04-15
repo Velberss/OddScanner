@@ -1,0 +1,12 @@
+﻿{
+  "games": [
+    {
+      "id": "match-101",
+      "teams": { "home": "Time A", "away": "Time B" },
+      "books": [
+        { "id": "bk-1", "name": "Casa1", "odds": { "home": 2.1, "draw": 3.3, "away": 3.6 } },
+        { "id": "bk-2", "name": "Casa2", "odds": { "home": 2.2, "draw": 3.2, "away": 3.5 } }
+      ]
+    }
+  ]
+}
